@@ -14,7 +14,7 @@
     <h3 class="title" id="propertyfax-title">PropertyFax</h3>
     <div class="author">Co-Founder and CTO</div>
     <div class="periodical"><em>Atlanta, GA, May 2025 - Present</em></div>
-    <div class="desc">My startup is creating CarFax-style reports, but for properties, ingesting data from 9+ sources, including local developments. Now piloting with 9+ real estate agents across Georgia, awaiting release.</div>
+    <div class="desc">My startup is creating CarFax-style reports, but for properties, ingesting data from 9+ sources to help homebuyers learn about new developments near the home they want to buy. We gather information that's buried across local government websites, zoning records, and planning documents into a single report.</div>
   </div>
 </article>
 </li>
