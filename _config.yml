@@ -5,9 +5,12 @@ affiliation: Georgia Institute of Technology
 affiliation_link: https://www.gatech.edu/
 email: navadeep.budda@gmail.com
 
-# Search Engine Optimization (SEO)
-keywords: Navadeep Budda, Georgia Tech, Computer Science, portfolio
+# Search and sharing
+url: https://navadeepbudda.com
+lang: en-US
 description: Computer Science Student at Georgia Tech
+plugins:
+  - jekyll-sitemap
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
@@ -18,9 +21,8 @@ devpost: https://devpost.com/NavadeepBudda
 
 # Images
 # Profile photo
-avatar: ./assets/img/avatar.jpg
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon.png
+avatar: /assets/img/avatar.jpg
+favicon: /assets/img/favicon.png
 
 # Footnote ("Powered by Jekyll and Minimal Light theme.")
 enable_footnote: false

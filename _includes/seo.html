@@ -1,0 +1,54 @@
+{% assign canonical_url = page.url | replace: '/index.html', '/' | absolute_url %}
+{% assign home_url = '/' | absolute_url %}
+<title>{{ site.title | escape }}</title>
+<meta name="author" content="{{ site.title | escape }}">
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="canonical" href="{{ canonical_url | escape }}">
+
+<meta property="og:type" content="profile">
+<meta property="og:url" content="{{ canonical_url | escape }}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ site.title | escape }}">
+<meta property="og:description" content="{{ site.description | escape }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ site.title | escape }}">
+<meta name="twitter:description" content="{{ site.description | escape }}">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ home_url | append: '#website' | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "name": {{ site.title | jsonify }}
+    },
+    {
+      "@type": "ProfilePage",
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "isPartOf": { "@id": {{ home_url | append: '#website' | jsonify }} },
+      "mainEntity": {
+        "@type": "Person",
+        "@id": {{ home_url | append: '#person' | jsonify }},
+        "name": {{ site.title | jsonify }},
+        "description": {{ site.description | jsonify }},
+        "url": {{ home_url | jsonify }},
+        "image": {{ site.avatar | absolute_url | jsonify }},
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": {{ site.affiliation | jsonify }},
+          "url": {{ site.affiliation_link | jsonify }}
+        },
+        "sameAs": [
+          {{ site.github_link | jsonify }},
+          {{ site.linkedin | jsonify }},
+          {{ site.devpost | jsonify }}
+        ]
+      }
+    }
+  ]
+}
+</script>

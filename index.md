@@ -14,9 +14,9 @@ Right now, I am leading development as the CTO of my startup PropertyFax. This c
 
 Outside of coding, I’ve previously served as the <a href="https://www.instagram.com/skillsusa_navadeep/" target="_blank">State Treasurer</a> of <a href="https://www.skillsusageorgia.org/state-officers" target="_blank">SkillsUSA Georgia</a>, representing {{ page.skillsusa_members }} members in America’s largest student workforce development organization. I also love running, <a href="https://www.youtube.com/watch?v=S7akgStvmTk" target="_blank">Minecraft speedrunning</a>, and mechanical pencils!
 
-<p class="notice"><i class="fas fa-briefcase"></i>&nbsp; <b>Incoming:</b> Fall 2027 Software Engineering Co-op (Billing Services) at Oglethorpe Power</p>
+<p class="notice">{% include icons/briefcase.svg %}&nbsp; <b>Incoming:</b> Fall 2027 Software Engineering Co-op (Billing Services) at Oglethorpe Power</p>
 
-<p class="notice"><i class="fas fa-handshake"></i>&nbsp; <b>Open to:</b> Summer 2027 Software Engineering internships</p>
+<p class="notice">{% include icons/handshake.svg %}&nbsp; <b>Open to:</b> Summer 2027 Software Engineering internships</p>
 
 
 {% include_relative _includes/experience.md %}

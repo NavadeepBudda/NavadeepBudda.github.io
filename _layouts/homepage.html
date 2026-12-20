@@ -1,36 +1,20 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: " en-US" }}">
+<html lang="{{ site.lang }}">
 
 <head>
-  <title>{{ site.title | escape }}</title>
-
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ site.description | escape }}">
-  <meta property="og:title" content="{{ site.title | escape }}">
-  <meta property="og:description" content="{{ site.description | escape }}">
-  {% if site.keywords %}  
-  <meta name="keywords" content="{{ site.keywords }}">
+  {% include seo.html %}
+
+  <link rel="icon" type="image/png" href="{{ site.favicon | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/source-serif-4.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {% if site.google_scholar or site.cv_link %}
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css"
+    integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
   {% endif %}
-  {% if site.canonical %}
-  <link rel="canonical" href="{{ site.canonical }}" />
-  {% endif %}
-
-  {% if site.favicon %}
-  <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
-  <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
-  <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
-  {% endif %}
-
-  <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css
-    integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin=anonymous>
-  <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css
-    integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin=anonymous>
-
-  <link rel="stylesheet" href="./assets/css/style.css">
-  <link rel="stylesheet" href="./assets/css/publications.css?v={{ site.time | date: '%s' }}">
-
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/previews.js' | relative_url }}"></script>
 </head>
 
 <body>
@@ -38,7 +22,7 @@
     <header>
 
       {% if site.avatar %}
-      <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /> </a>
+      <span class="image avatar"><img src="{{ site.avatar | relative_url }}" width="600" height="800" alt="{{ site.title | escape }}"></span>
       {% endif %}
       <br>
       {% if site.logo %}
@@ -51,24 +35,24 @@
       {% endif %}
 
       {% if site.position %}
-      <position style="font-size:1.10rem;">{{ site.position }}</position>
+      <span style="font-size:1.10rem;">{{ site.position }}</span>
       <br>
       {% endif %}
       {% if site.subposition %}
       <a href="{{ site.subposition_link }}" class="no-color" rel="noopener" target="_blank">
-        <position style="font-size:0.95rem">{{ site.subposition }}</position>
+        <span style="font-size:0.95rem">{{ site.subposition }}</span>
       </a>
       <br>
       {% endif %}
       {% if site.subaffiliation %}
       <a href="{{ site.subaffiliation_link }}" rel="noopener" target="_blank">
-        <autocolor>{{ site.subaffiliation }},</autocolor>
+        <span class="autocolor">{{ site.subaffiliation }},</span>
       </a>
       <br>
       {% endif %}
       {% if site.affiliation %}
       <a href="{{ site.affiliation_link }}" rel="noopener" target="_blank">
-        <autocolor>{{ site.affiliation }}</autocolor>
+        <span class="autocolor">{{ site.affiliation }}</span>
       </a>
       <br>
       {% endif %}
@@ -78,19 +62,16 @@
       </a>
       {% endif %}
       {% if site.email %}
-      <a href="mailto: {{ site.email }}" style="color:#6d6d6d">
-        <email>
-          {{ site.email }}
-        </email>
-      </a>
+      <a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a>
       {% endif %}
 
       <br>
       <br>
+      <!-- Font Awesome Free 5.11.2 by @fontawesome, CC BY 4.0 (https://fontawesome.com/license/free) -->
       <div class="social-icons">
         {% if site.email %}
         <a style="margin: 0 5px 0 0" href="mailto:{{ site.email }}" aria-label="Email">
-          <i class="fas fa-envelope"></i>
+          {% include icons/envelope.svg %}
         </a>
         {% endif %}
 
@@ -107,33 +88,33 @@
         {% endif %}
 
         {% if site.github_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}" target="_blank" aria-label="GitHub">
-          <i class="fab fa-github"></i>
+        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}" target="_blank" rel="noopener" aria-label="GitHub">
+          {% include icons/github.svg %}
         </a>
         {% endif %}
 
         {% if site.linkedin %}
-        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}" target="_blank" aria-label="LinkedIn">
-          <i class="fab fa-linkedin"></i>
+        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">
+          {% include icons/linkedin.svg %}
         </a>
         {% endif %}
 
         {% if site.devpost %}
-        <a style="margin: 0 5px 0 0" href="{{ site.devpost }}" target="_blank" aria-label="Devpost">
+        <a style="margin: 0 5px 0 0" href="{{ site.devpost }}" target="_blank" rel="noopener" aria-label="Devpost">
           <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:1.25rem;height:1.25rem;fill:currentColor;vertical-align:-0.22em"><title>Devpost</title><path d="M6.002 1.61L0 12.004 6.002 22.39h11.996L24 12.004 17.998 1.61zm1.593 4.084h3.947c3.605 0 6.276 1.695 6.276 6.31 0 4.436-3.21 6.302-6.456 6.302H7.595zm2.517 2.449v7.714h1.241c2.646 0 3.862-1.55 3.862-3.861.009-2.569-1.096-3.853-3.767-3.853Z"/></svg>
         </a>
         {% endif %}
 
         {% if site.twitter %}
-        <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
-          <i class="fab fa-twitter"></i>
+        <a style="margin: 0 0 0 0" href="{{ site.twitter }}" aria-label="Twitter">
+          {% include icons/twitter.svg %}
         </a>
         {% endif %}
       </div>
       <br>
 
     </header>
-    <section>
+    <main>
 
       {{ content }}
 
@@ -144,10 +125,7 @@
             rel="noopener">Minimal Light</a> theme. </small></p>
       {% endif %}
 
-    </section>
-    <footer>
-
-    </footer>
+    </main>
   </div>
 </body>
 

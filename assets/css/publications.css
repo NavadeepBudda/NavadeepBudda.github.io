@@ -112,6 +112,10 @@ blockquote {
 }
 
 .publications ol.bibliography li .title {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
   font-weight: bolder;
 }
 
@@ -137,6 +141,7 @@ blockquote {
 }
 
 .publications .links a.btn {
+  font-size: 12px;
   display: flex;
   align-items: center;
   box-sizing: border-box;
@@ -197,14 +202,22 @@ blockquote {
   border-color: var(--global-text-color);
 }
 
+.publications .preview {
+  display: block;
+}
+
 .publications ol.bibliography li .teaser {
   border-radius: 8px;
   box-shadow: 3px 3px 6px #888;
   display: block;
   width: calc(100% - 10px);
-  aspect-ratio: 225 / 123;
+  height: auto;
   margin: 5px;
   object-fit: cover;
+}
+
+.publications ol.bibliography li .teaser:not(.logo) {
+  aspect-ratio: 225 / 123;
 }
 /* Show the whole image (letterboxed) instead of cropping it to the teaser box */
 .publications ol.bibliography li .teaser.teaser-contain {
@@ -240,7 +253,6 @@ blockquote {
 
 .publications ol.bibliography li .teaser.logo {
   width: 180px;
-  aspect-ratio: auto;
   margin: 0 0 0 5px;
   box-shadow: none;
   border-radius: 0;
