@@ -1,5 +1,5 @@
 <picture class="preview">
   <source media="(scripting: enabled), (prefers-reduced-motion: reduce)" srcset="assets/img/{{ include.name }}-still.jpg">
   <img src="assets/img/{{ include.name }}.webp" class="teaser img-fluid z-depth-1"
-       width="{{ include.width }}" height="{{ include.height }}" loading="lazy" decoding="async" alt="{{ include.alt | escape }}">
+       width="{{ include.width }}" height="{{ include.height }}" fetchpriority="low" decoding="async" alt="{{ include.alt | escape }}">
 </picture>
