@@ -45,13 +45,6 @@ blockquote {
   font-size: 1.2rem;
 }
 
-@media print,
-screen and (min-width: 480px) {
-  .col-sm-9 {
-    width: 100%;
-  }
-}
-
 .publications {
   margin-top: 2rem;
 }
@@ -92,7 +85,6 @@ screen and (min-width: 480px) {
 }
 
 .publications ol.bibliography li .abbr {
-  height: 8rem;
   margin-bottom: 0.5rem;
 }
 
@@ -137,30 +129,32 @@ screen and (min-width: 480px) {
   font-style: normal;
 }
 
-.publications ol.bibliography li .links a.btn {
-  color: #000000;
-  border: 1px solid #000000;
-  padding-left: 0.5rem;
-  padding-right: 0.5rem;
-  padding-top: 0.1rem;
-  padding-bottom: 0.1rem;
+.publications .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-top: 0.375rem;
+}
+
+.publications .links a.btn {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 0.1rem 0.5rem;
+  overflow-wrap: anywhere;
+  color: #000;
+  border: 1px solid currentColor;
 }
 
 @media (prefers-color-scheme: dark) {
-  .publications ol.bibliography li .links a.btn {
-    color: #FFFFFF;
-    border: 1px solid #FFFFFF;
-    padding-left: 0.5rem;
-    padding-right: 0.5rem;
-    padding-top: 0.1rem;
-    padding-bottom: 0.1rem;
+  .publications .links a.btn {
+    color: #fff;
   }
-
 }
 
-.publications ol.bibliography li .links a.btn:hover {
-  color: #B3A369 !important;
-  border-color: #B3A369;
+.publications .links a.btn:hover {
+  color: #B3A369;
 }
 
 .publications ol.bibliography li .hidden {
@@ -206,11 +200,10 @@ screen and (min-width: 480px) {
 .publications ol.bibliography li .teaser {
   border-radius: 8px;
   box-shadow: 3px 3px 6px #888;
-  height: 123px;
-  width: 400px;
-  margin-top: 5px;
-  margin-left: 5px;
-  margin-bottom: 5px;
+  display: block;
+  width: calc(100% - 10px);
+  aspect-ratio: 225 / 123;
+  margin: 5px;
   object-fit: cover;
 }
 /* Show the whole image (letterboxed) instead of cropping it to the teaser box */
@@ -225,82 +218,87 @@ screen and (min-width: 480px) {
   margin-bottom: 2px;
 }
 
-/* Match the example's teaser column (about 255px wide, 225x123 teaser), for images and videos alike */
-@media screen and (min-width: 481px) {
-  .publications ol.bibliography li .abbr {
-    flex: 0 0 255px;
-    max-width: 255px;
-    box-sizing: border-box;
-  }
-  .publications ol.bibliography li .teaser {
-    width: 225px;
-  }
-}
-
-/* Phones: teaser fills the width, and entries without one skip the empty space */
-@media screen and (max-width: 480px) {
-  .publications ol.bibliography li .teaser {
-    width: calc(100% - 10px);
-    height: auto;
-    aspect-ratio: 225 / 123;
-  }
-  .publications ol.bibliography li .abbr {
-    height: auto;
-  }
-  .publications ol.bibliography li .abbr.no-media {
-    display: none;
-  }
-}
-
 /* Text-only sections (Leadership) */
 .publications.text-only ol.bibliography li {
   min-height: 0;
   margin-bottom: 1rem;
 }
 
-/* Logos (Oglethorpe Power, Georgia Tech): cropped tight, no card, light/dark versions swap automatically */
-.publications ol.bibliography li .abbr.logo-col {
-  height: auto;
-  display: flex;
-  justify-content: center;
+.publications.text-only ol.bibliography li > .title,
+.publications.text-only ol.bibliography li > .author,
+.publications.text-only ol.bibliography li > .desc,
+.publications.text-only ol.bibliography li > .links {
+  margin-left: 20px;
+  padding-right: 15px;
 }
+
+/* Logos (Oglethorpe Power, Georgia Tech) */
+.publications ol.bibliography li .abbr.logo-col {
+  display: flex;
+  margin: 4px 0 10px;
+}
+
 .publications ol.bibliography li .teaser.logo {
-  width: 170px;
-  height: auto;
+  width: 180px;
   aspect-ratio: auto;
-  margin: 0;
+  margin: 0 0 0 5px;
   box-shadow: none;
   border-radius: 0;
   background: transparent;
   object-fit: contain;
 }
-@media screen and (max-width: 480px) {
-  .publications ol.bibliography li .abbr.logo-col {
-    justify-content: flex-start;
-    margin: 4px 0 10px;
+
+@media screen and (max-width: 640px) {
+  .publications ol.bibliography li + li {
+    margin-top: 1.5rem;
   }
-  .publications ol.bibliography li .teaser.logo {
-    width: 180px;
-    margin-left: 5px;
+
+  .publications ol.bibliography li .abbr.no-media {
+    display: none;
+  }
+
+  .publications .links a.btn {
+    min-height: 2.25rem;
   }
 }
 
-/* Leadership: text-only entries line up with the text of entries that have a teaser */
-@media screen and (min-width: 481px) {
+/* Only put the teaser beside the text when both columns have room. */
+@media screen and (min-width: 641px) {
+  .pub-row {
+    display: flex;
+    align-items: center;
+  }
+
+  .pub-row .col-sm-9 {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .publications ol.bibliography li .abbr {
+    flex: 0 0 255px;
+    box-sizing: border-box;
+  }
+
+  .publications ol.bibliography li .teaser {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .publications ol.bibliography li .abbr.logo-col {
+    justify-content: center;
+    margin-top: 0;
+  }
+
+  .publications ol.bibliography li .teaser.logo {
+    width: 170px;
+    margin: 0;
+  }
+
   .publications.text-only ol.bibliography li > .title,
   .publications.text-only ol.bibliography li > .author,
   .publications.text-only ol.bibliography li > .desc,
   .publications.text-only ol.bibliography li > .links {
     margin-left: 275px;
-    padding-right: 15px;
-  }
-}
-@media screen and (max-width: 480px) {
-  .publications.text-only ol.bibliography li > .title,
-  .publications.text-only ol.bibliography li > .author,
-  .publications.text-only ol.bibliography li > .desc,
-  .publications.text-only ol.bibliography li > .links {
-    margin-left: 20px;
-    padding-right: 15px;
   }
 }

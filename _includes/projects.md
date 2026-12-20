@@ -13,7 +13,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title">Waste2Taste</div>
     <div class="author">Python, Flask, Pandas, Supabase, Snowflake Cortex, Raspberry Pi</div>
-    <div class="desc">Won Best Use of Snowflake API at HackGT 12 (900+ competitors). Measures how much food students leave on their plates at dining halls and suggests recipes to chefs that students will actually finish, reducing food waste.</div>
+    <div class="desc">Won Best Use of Snowflake API at HackGT 12 ({{ page.hackgt_competitors }} competitors). Measures how much food students leave on their plates at dining halls and suggests recipes to chefs that students will actually finish, reducing food waste.</div>
     <div class="links">
       <a href="https://github.com/NavadeepBudda/waste2taste-api" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">GitHub</a>
       <a href="https://devpost.com/software/waste2taste-etwp34" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Devpost</a>
@@ -32,7 +32,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title">Lucid</div>
     <div class="author">Python, FastAPI, MediaPipe, OpenCV, React, TypeScript, Snowflake</div>
-    <div class="desc">Won Best Use of Snowflake API at AI ATL 2025 (400+ competitors). Watches a truck driver's face and heart rate to catch drowsiness 30 to 120 seconds before they fall asleep.</div>
+    <div class="desc">Won Best Use of Snowflake API at AI ATL 2025 ({{ page.ai_atl_competitors }} competitors). Watches a truck driver's face and heart rate to catch drowsiness 30 to 120 seconds before they fall asleep.</div>
     <div class="links">
       <a href="https://github.com/amukker15/AI-ATL-Hackathon" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">GitHub</a>
       <a href="https://devpost.com/software/lucid-nijx3r" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Devpost</a>

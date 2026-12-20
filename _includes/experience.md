@@ -31,7 +31,7 @@
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://opc.com/" target="_blank">Oglethorpe Power</a></div>
-    <div class="author">Software Engineering Co-op (Billing Services), formally Billing Co-op</div>
+    <div class="author">Software Engineering Co-op in Billing Services (officially Billing Co-op)</div>
     <div class="periodical"><em>Tucker, GA, August 2027 - December 2027</em></div>
     <div class="desc">Helping power the billing software behind generating power for 38 Georgia electric membership corporations (EMCs) and the approximately 4.7 million people they serve.</div>
   </div>

@@ -14,7 +14,7 @@
     <div class="title">MicrobeRelay</div>
     <div class="author">Research Intern at the University of Pennsylvania’s Sun Lab</div>
     <div class="periodical"><em>August 2025 - May 2026</em></div>
-    <div class="desc">Under <a href="https://www.bio.upenn.edu/people/xin-sun" target="_blank">Professor Xin Sun</a>, while researching microbial denitrification, I developed MicrobeRelay, an educational website that teaches the lab's findings to her Penn students and 6 AP classrooms, now used by over 280 people with 480+ pre/post quiz responses.</div>
+    <div class="desc">Under <a href="https://www.bio.upenn.edu/people/xin-sun" target="_blank">Professor Xin Sun</a>, while researching microbial denitrification, I developed MicrobeRelay, an educational website that teaches the lab's findings to her Penn students and 6 AP classrooms, now used by over {{ page.microberelay_users }} people with 480+ pre/post quiz responses.</div>
     <div class="links">
       <a href="https://microbe-relay.netlify.app/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">MicrobeRelay</a>
       <a href="https://github.com/NavadeepBudda/microbe-relay" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">MicrobeRelay GitHub</a>

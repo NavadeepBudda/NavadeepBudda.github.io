@@ -13,7 +13,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title">SkillsUSA Georgia</div>
     <div class="author">State Treasurer, February 2025 - February 2026</div>
-    <div class="desc">Served as 1 of 6 state officers, elected by 600+ voting delegates, to represent our 11,000+ members across 250+ chapters in the largest student workforce development organization. I advised on $1.1M+ in revenue and $64K+ in grants while net assets grew 16%. I also led a state advocacy effort to close a gap leaving half of advisors uncompensated, meeting with the House Speaker and Education Appropriations chair.</div>
+    <div class="desc">Served as 1 of 6 state officers, elected by 600+ voting delegates, to represent our {{ page.skillsusa_members }} members across 250+ chapters in the largest student workforce development organization. I advised on $1.1M+ in revenue and $64K+ in grants while net assets grew 16%. I also led a state advocacy effort to close a gap leaving half of advisors uncompensated, meeting with the House Speaker and Education Appropriations chair.</div>
     <div class="links">
       <a href="https://www.instagram.com/skillsusa_navadeep/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">My SkillsUSA Instagram</a>
       <a href="https://www.skillsusageorgia.org/state-officers" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">SkillsUSA Georgia Team</a>
@@ -26,7 +26,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/gt-webdev.webp" class="teaser img-fluid z-depth-1" decoding="async" alt="">
+    <img src="assets/img/gt-webdev.webp" class="teaser img-fluid z-depth-1" decoding="async" alt="ReClaim demo showing a search for reclaimed oak flooring" style="background: url(assets/img/gt-webdev-still.jpg) center / cover;">
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
