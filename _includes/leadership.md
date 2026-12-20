@@ -26,7 +26,7 @@
 <article class="pub-row" id="reclaim" aria-labelledby="reclaim-title">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% include preview.html name="gt-webdev" width=480 height=262 alt="A search for oak in ReClaim brings up reclaimed flooring and pickup details." %}
+    {% include preview.html name="gt-webdev" width=480 height=262 alt="A buyer browses ReClaim, selects Shaker cabinets, and schedules a pickup." %}
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
