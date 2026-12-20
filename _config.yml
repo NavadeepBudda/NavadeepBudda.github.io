@@ -22,7 +22,8 @@ devpost: https://devpost.com/NavadeepBudda
 # Images
 # Profile photo
 avatar: /assets/img/avatar.jpg
-favicon: /assets/img/favicon.png
+favicon: /assets/img/favicon.svg
+favicon_fallback: /assets/img/favicon.png
 
 # Footnote ("Powered by Jekyll and Minimal Light theme.")
 enable_footnote: false

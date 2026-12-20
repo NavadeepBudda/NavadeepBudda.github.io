@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <title>Navadeep Budda</title>
+  <style>
+    path { fill: #003057; }
+    @media (prefers-color-scheme: dark) {
+      path { fill: #fff; }
+    }
+  </style>
+  <path transform="translate(22.61 727.51) scale(1 -1)" d="M29.68 0V68.13L131.94 73.13H173.09L291.12 68.13V0ZM114.14 0V623.83H169.84L187.56 291.58V0ZM464.54 589.12V657.26H725.09V589.12L625.28 584.12H584.47ZM521.48 -2.24 177.66 537.11H146.34L128.87 586.93L37.25 588.89V657.26H284.66L578.8 194.58L581.88 192.68L568.94 395.47V657.26H641.42V-2.24Z"/>
+</svg>
