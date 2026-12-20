@@ -1,0 +1,16 @@
+---
+---
+
+@import "minimal-light";
+
+// Announcement text (Incoming / Open to) with an icon and bold label (used on the homepage between About Me and Research Interests).
+.notice {
+  color: #003057;
+}
+
+// A lighter blue so the text stays readable on the dark-mode background.
+@media (prefers-color-scheme: dark) {
+  .notice {
+    color: #8FB8EA;
+  }
+}

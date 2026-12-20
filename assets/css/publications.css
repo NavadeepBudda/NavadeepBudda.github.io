@@ -1,0 +1,306 @@
+.badge {
+  display: inline-block;
+  padding: 0.25em 0.4em;
+  font-size: 75%;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 0.25rem;
+  transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.badge {
+  color: #fff !important;
+  border-radius: 0.125rem;
+  -webkit-box-shadow: 0 2px 5px 0 rgb(0 0 0 / 16%), 0 2px 10px 0 rgb(0 0 0 / 12%);
+  box-shadow: 0 2px 5px 0 rgb(0 0 0 / 16%), 0 2px 10px 0 rgb(0 0 0 / 12%);
+}
+
+:root {
+  --global-bg-color: #ffffff;
+  --global-code-bg-color: rgba(181, 9, 172, 0.05);
+  --global-text-color: #000000;
+  --global-text-color-light: #828282;
+  --global-theme-color: #003057;
+  --global-hover-color: #ffb81c;
+  --global-footer-bg-color: #1c1c1c;
+  --global-footer-text-color: #e8e8e8;
+  --global-footer-link-color: #ffffff;
+  --global-distill-app-color: #828282;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --global-theme-color: #8FB8EA;
+  }
+}
+
+blockquote {
+  background: var(--global-bg-color);
+  border-left: 2px solid var(--global-theme-color);
+  margin: 1.5em 10px;
+  padding: 0.5em 10px;
+  font-size: 1.2rem;
+}
+
+@media print,
+screen and (min-width: 480px) {
+  .col-sm-9 {
+    width: 100%;
+  }
+}
+
+.publications {
+  margin-top: 2rem;
+}
+
+.publications h1 {
+  color: var(--global-theme-color);
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.publications h2 {
+  margin-bottom: 1rem;
+}
+
+.publications h2 span {
+  font-size: 1.5rem;
+}
+
+.publications h2.year {
+  color: #e8e8e8;
+  border-top: 1px solid #e8e8e8;
+  margin-top: 2rem;
+  margin-bottom: 0rem;
+  text-align: right;
+}
+
+.publications ol.bibliography {
+  list-style: none;
+  padding: 0;
+  margin-top: 0;
+}
+
+.publications ol.bibliography li {
+  min-height: 110px;
+  margin-bottom: 0.5rem;
+}
+
+.publications ol.bibliography li .abbr {
+  height: 8rem;
+  margin-bottom: 0.5rem;
+}
+
+.publications ol.bibliography li .abbr abbr {
+  display: inline-block;
+  background-color: var(--global-theme-color);
+  padding-left: 1rem;
+  padding-right: 1rem;
+  position: absolute;
+  top: 8px;
+  left: 16px;
+}
+
+.publications ol.bibliography li .abbr abbr a {
+  color: white;
+}
+
+.publications ol.bibliography li .abbr abbr a:hover {
+  text-decoration: none;
+}
+
+.publications ol.bibliography li .abbr .award {
+  color: var(--global-theme-color) !important;
+  border: 1px solid var(--global-theme-color);
+}
+
+.publications ol.bibliography li .title {
+  font-weight: bolder;
+}
+
+.publications ol.bibliography li .author a {
+  border-bottom: 1px var(--global-theme-color);
+}
+
+.publications ol.bibliography li .author a:hover {
+  border-bottom-style: solid;
+  text-decoration: none;
+}
+
+.publications ol.bibliography li .author>em {
+  border-bottom: 1px solid;
+  font-style: normal;
+}
+
+.publications ol.bibliography li .links a.btn {
+  color: #000000;
+  border: 1px solid #000000;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-top: 0.1rem;
+  padding-bottom: 0.1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .publications ol.bibliography li .links a.btn {
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-top: 0.1rem;
+    padding-bottom: 0.1rem;
+  }
+
+}
+
+.publications ol.bibliography li .links a.btn:hover {
+  color: #B3A369 !important;
+  border-color: #B3A369;
+}
+
+.publications ol.bibliography li .hidden {
+  font-size: 0.875rem;
+  max-height: 0px;
+  overflow: hidden;
+  text-align: justify;
+  -webkit-transition: 0.15s ease;
+  -moz-transition: 0.15s ease;
+  -ms-transition: 0.15s ease;
+  -o-transition: 0.15s ease;
+  transition: all 0.15s ease;
+}
+
+.publications ol.bibliography li .hidden p {
+  line-height: 1.4em;
+  margin: 10px;
+}
+
+.publications ol.bibliography li .hidden pre {
+  font-size: 1em;
+  line-height: 1.4em;
+  padding: 10px;
+}
+
+.publications ol.bibliography li .hidden.open {
+  max-height: 100em;
+  -webkit-transition: 0.15s ease;
+  -moz-transition: 0.15s ease;
+  -ms-transition: 0.15s ease;
+  -o-transition: 0.15s ease;
+  transition: all 0.15s ease;
+}
+
+.publications ol.bibliography li div.abstract.hidden {
+  border: dashed 1px var(--global-bg-color);
+}
+
+.publications ol.bibliography li div.abstract.hidden.open {
+  border-color: var(--global-text-color);
+}
+
+.publications ol.bibliography li .teaser {
+  border-radius: 8px;
+  box-shadow: 3px 3px 6px #888;
+  height: 123px;
+  width: 400px;
+  margin-top: 5px;
+  margin-left: 5px;
+  margin-bottom: 5px;
+  object-fit: cover;
+}
+/* Show the whole image (letterboxed) instead of cropping it to the teaser box */
+.publications ol.bibliography li .teaser.teaser-contain {
+  object-fit: contain;
+  background-color: #ffffff;
+}
+
+/* Short description under each entry */
+.publications ol.bibliography li .desc {
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+/* Match the example's teaser column (about 255px wide, 225x123 teaser), for images and videos alike */
+@media screen and (min-width: 481px) {
+  .publications ol.bibliography li .abbr {
+    flex: 0 0 255px;
+    max-width: 255px;
+    box-sizing: border-box;
+  }
+  .publications ol.bibliography li .teaser {
+    width: 225px;
+  }
+}
+
+/* Phones: teaser fills the width, and entries without one skip the empty space */
+@media screen and (max-width: 480px) {
+  .publications ol.bibliography li .teaser {
+    width: calc(100% - 10px);
+    height: auto;
+    aspect-ratio: 225 / 123;
+  }
+  .publications ol.bibliography li .abbr {
+    height: auto;
+  }
+  .publications ol.bibliography li .abbr.no-media {
+    display: none;
+  }
+}
+
+/* Text-only sections (Leadership) */
+.publications.text-only ol.bibliography li {
+  min-height: 0;
+  margin-bottom: 1rem;
+}
+
+/* Logos (Oglethorpe Power, Georgia Tech): cropped tight, no card, light/dark versions swap automatically */
+.publications ol.bibliography li .abbr.logo-col {
+  height: auto;
+  display: flex;
+  justify-content: center;
+}
+.publications ol.bibliography li .teaser.logo {
+  width: 170px;
+  height: auto;
+  aspect-ratio: auto;
+  margin: 0;
+  box-shadow: none;
+  border-radius: 0;
+  background: transparent;
+  object-fit: contain;
+}
+@media screen and (max-width: 480px) {
+  .publications ol.bibliography li .abbr.logo-col {
+    justify-content: flex-start;
+    margin: 4px 0 10px;
+  }
+  .publications ol.bibliography li .teaser.logo {
+    width: 180px;
+    margin-left: 5px;
+  }
+}
+
+/* Leadership: text-only entries line up with the text of entries that have a teaser */
+@media screen and (min-width: 481px) {
+  .publications.text-only ol.bibliography li > .title,
+  .publications.text-only ol.bibliography li > .author,
+  .publications.text-only ol.bibliography li > .desc,
+  .publications.text-only ol.bibliography li > .links {
+    margin-left: 275px;
+    padding-right: 15px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .publications.text-only ol.bibliography li > .title,
+  .publications.text-only ol.bibliography li > .author,
+  .publications.text-only ol.bibliography li > .desc,
+  .publications.text-only ol.bibliography li > .links {
+    margin-left: 20px;
+    padding-right: 15px;
+  }
+}

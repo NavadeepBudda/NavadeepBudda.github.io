@@ -1,0 +1,39 @@
+# Basic Information
+title: Navadeep Budda
+position: B.S. in Computer Science
+affiliation: Georgia Institute of Technology
+affiliation_link: https://www.gatech.edu/
+email: navadeep.budda@gmail.com
+
+# Search Engine Optimization (SEO)
+keywords: Navadeep Budda, Georgia Tech, Computer Science, portfolio
+description: Navadeep Budda, Computer Science at Georgia Tech.
+
+# Links
+# If you don't need one of them, you may delete the corresponding line.
+github_link: https://github.com/NavadeepBudda
+linkedin: https://www.linkedin.com/in/navadeepbudda
+devpost: https://devpost.com/NavadeepBudda
+# cv_link: assets/files/Navadeep_Budda_Resume.pdf
+
+# Images
+# Profile photo
+avatar: ./assets/img/avatar.jpg
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon.png
+
+# Footnote ("Powered by Jekyll and Minimal Light theme.")
+enable_footnote: false
+
+markdown: kramdown
+
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+
+# Keep straight apostrophes and quotes exactly as written
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
