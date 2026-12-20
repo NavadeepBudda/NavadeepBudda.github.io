@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
   <script defer src="{{ '/assets/js/previews.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/section-menu.js' | relative_url }}"></script>
 </head>
 
 <body>
@@ -113,6 +114,17 @@
         </a>
         {% endif %}
       </div>
+      <details class="section-menu">
+        <summary>Jump to section</summary>
+        <nav aria-label="Portfolio sections">
+          <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#leadership">Leadership</a>
+          <a href="#awards">Awards</a>
+          <a href="#education">Education</a>
+        </nav>
+      </details>
       <br>
 
     </header>
