@@ -581,9 +581,16 @@ main h2[id] {
   }
 
   .section-menu nav {
-    width: 224px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 290px;
     font-size: 15.5px;
     line-height: 44px;
+  }
+
+  .section-menu a {
+    padding: 0 10px;
   }
 }
 
